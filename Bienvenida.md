@@ -1,11 +1,12 @@
-#TourAPP
+# TourAPP
 
-##Índice
-1. [Introducción](#introducción)
-2. [Integrantes del Grupo](grupo)
-3. [Funcionalidades](funcion)
-4. [Documentos](diagrama)
-5. [Contactos](contacto)
+## Índice
+1. Introducción
+2. Integrantes del Equipo
+3. Funcionalidades
+4. Documentos
+5. Contacto
+
 
 ## Introducción
 **TourAPP** es una aplicación móvil diseñada para facilitar la organización de viajes. Permite a nuestros usuarios planificar sus rutas, encontraar sus puntos de interés y gestionar su itinerario de manera mucho más eficiente.
@@ -29,7 +30,7 @@ TourAPP cuenta con las siguientes funciones:
 - **Perfiles personalizados**: Guarda preferencias de viaje y destinos favoritos.
 
 
-##Documentos
+## Documentos
 - **Presentación** = https://www.canva.com/design/DAGd42_ct8k/WpE7V8ypIiq2_ue_LymiCw/edit
 - **Diagramas** = 
 - **Mock-ups** = https://www.figma.com/design/SRrPYM1wLjeG0b1FAc6Vyj/TourApp?node-id=0-1&p=f&t=zOZikukWfbIwCbTJ-0
