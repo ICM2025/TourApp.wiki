@@ -16,7 +16,6 @@ EStamos enfocados en brindar a cada uno de nuestros usuarios una experiencia muc
 - **Felipe Garrido Flores** - Me considero un apasionado por la tecnología y fue por el cual quise adentrarme mucho más aprendiendo varios lenguajes de programación, últimamente me ha interesado bastante la parte de diseño en cuestión a páginas profundizándome mucho más en el mundo de JavaScript, CSS y HTML.
 - **Cristian Eduardo Vargas Cuadros** - Le apasiona cocinar, jugar ajedrez y hacer ejercicio. Disfruta de actividades que combinan creatividad, estrategia y un estilo de vida activo. 
 -  **Carlos Eduardo Rojas Martínez** - Le apasiona la música, los juegos y la programación. Disfruta de actividades que combinan creatividad, entretenimiento y lógica.
-- **Johan Sebastian López Arciniegas** - Le apasiona mantenerse activo, dedicando tiempo al ejercicio y al fútbol. Disfruta del deporte como una forma de superación personal y diversión.
 - **Arley Bernal Muñetón** - Le encanta la música, los juegos, los gatos y disfrutar de la comida. Apasionado por actividades que combinan entretenimiento, compañía y placeres cotidianos.
 
 
